@@ -1,14 +1,17 @@
 :root {
-  --bg: #eef2ef;
+  --bg: #eaf4f6;
   --card: #ffffff;
-  --ink: #17221c;
-  --muted: #4b5e54;
-  --accent: #1b5e47;
-  --accent-hover: #124231;
-  --line: #cfd9d3;
+  --ink: #0f242c;
+  --muted: #3d5a66;
+  --ocean: #0284c7;
+  --forest: #15803d;
+  --accent-dark: #0c5460;
+  --line: #c7dde3;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -28,7 +31,7 @@ body {
 /* Header */
 .site-header {
   background: var(--card);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 2px solid var(--line);
 }
 
 .nav-row {
@@ -41,9 +44,9 @@ body {
 }
 
 .brand {
-  font-size: 1.25rem;
+  font-size: 1.3rem;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--ocean);
   text-decoration: none;
 }
 
@@ -59,25 +62,25 @@ body {
 .nav-list a {
   color: var(--ink);
   text-decoration: none;
-  padding-bottom: 0.2rem;
+  padding-bottom: 0.25rem;
   border-bottom: 2px solid transparent;
   transition: color 0.2s, border-color 0.2s;
 }
 
 .nav-list a:hover,
 .nav-list a[aria-current="page"] {
-  color: var(--accent);
-  border-bottom-color: var(--accent);
+  color: var(--forest);
+  border-bottom-color: var(--forest);
 }
 
 /* Hero */
 .hero {
   margin-top: 2rem;
   padding: clamp(1.5rem, 4vw, 2.75rem);
-  border-radius: 12px;
-  background: linear-gradient(135deg, #ffffff 0%, #dce8e1 100%);
-  border: 1px solid var(--line);
-  box-shadow: 0 8px 20px rgba(23, 34, 28, 0.06);
+  border-radius: 14px;
+  background: linear-gradient(125deg, #0284c7 0%, #0ea5e9 48%, #16a34a 100%);
+  color: #ffffff;
+  box-shadow: 0 12px 24px rgba(2, 132, 199, 0.22);
 }
 
 .tag {
@@ -86,7 +89,7 @@ body {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--accent);
+  color: #dcfce7;
 }
 
 h1 {
@@ -97,30 +100,32 @@ h1 {
 
 .hero p {
   max-width: 58ch;
-  color: var(--muted);
+  color: #f0f9ff;
 }
 
 .btn {
   display: inline-block;
   margin-top: 0.75rem;
-  padding: 0.7rem 1.2rem;
+  padding: 0.72rem 1.25rem;
   border-radius: 8px;
-  background: var(--accent);
-  color: #ffffff;
+  background: #ffffff;
+  color: var(--forest);
   font-weight: 700;
   text-decoration: none;
-  transition: background 0.2s, transform 0.2s;
+  transition: background 0.2s, color 0.2s, transform 0.2s;
 }
 
 .btn:hover {
-  background: var(--accent-hover);
-  transform: translateY(-1px);
+  background: #dcfce7;
+  color: #14532d;
+  transform: translateY(-2px);
 }
 
 /* Cards */
 h2 {
   margin: 2.5rem 0 1rem;
   font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  color: var(--accent-dark);
 }
 
 .grid {
@@ -133,15 +138,21 @@ h2 {
 .card {
   background: var(--card);
   border: 1px solid var(--line);
+  border-top: 4px solid var(--ocean);
   border-radius: 12px;
   padding: 1.4rem;
-  box-shadow: 0 6px 16px rgba(23, 34, 28, 0.04);
-  transition: transform 0.2s, border-color 0.2s;
+  box-shadow: 0 8px 18px rgba(15, 36, 44, 0.06);
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.card:nth-child(even) {
+  border-top-color: var(--forest);
 }
 
 .card:hover {
-  transform: translateY(-2px);
-  border-color: var(--accent);
+  transform: translateY(-3px);
+  border-color: var(--forest);
+  box-shadow: 0 12px 22px rgba(15, 36, 44, 0.1);
 }
 
 .card h3 {
@@ -154,18 +165,19 @@ h2 {
 }
 
 .card a {
-  color: var(--accent);
+  color: var(--ocean);
   font-weight: 700;
   text-decoration: none;
 }
 
 .card a:hover {
+  color: var(--forest);
   text-decoration: underline;
 }
 
 /* Footer */
 .site-footer {
-  border-top: 1px solid var(--line);
+  border-top: 2px solid var(--line);
   padding-block: 1.5rem;
   color: var(--muted);
   font-size: 0.9rem;
