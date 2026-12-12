@@ -203,3 +203,38 @@ h2 {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+.table-wrap {
+  overflow-x: auto;
+  margin-bottom: 3rem;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  box-shadow: 0 8px 18px rgba(15, 36, 44, 0.06);
+}
+
+.clue-table {
+  width: 100%;
+  min-width: 580px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.clue-table th,
+.clue-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.clue-table thead th {
+  background: var(--ocean);
+  color: #ffffff;
+  font-size: 0.9rem;
+}
+
+.clue-table tbody tr:nth-child(even) {
+  background: #f4fafc;
+}
+
+.clue-table tbody th {
+  color: var(--accent-dark);
+}
