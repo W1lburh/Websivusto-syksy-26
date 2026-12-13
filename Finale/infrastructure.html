@@ -22,47 +22,113 @@
   </header>
 
   <main class="container">
-    <section class="hero">
-      <p class="tag">Built Environment Clues</p>
-      <h1>Road Markings, Utility Poles, and Traffic Side</h1>
-      <p>
-        Roads, lines, and poles follow national habits and rules. Comparing them helps
-        you narrow down the country or region even when the scenery looks similar.
-      </p>
-      <a href="scripts-and-quiz.html" class="btn">Next: Scripts &amp; Quiz</a>
+    <section class="hero hero-split">
+      <div class="hero-copy">
+        <p class="tag">Built Environment Clues</p>
+        <h1>Road Markings, Utility Poles, and Traffic Side</h1>
+        <p>
+          Roads, lines, poles, and signs follow country rules and local habits. Even when
+          trees and hills look similar, road details help narrow down the region fast.
+        </p>
+        <a href="#clue-comparison" class="btn">Jump to Comparison Table</a>
+      </div>
+
+      <figure class="hero-media">
+        <img src="road.jpg" alt="Paved road surface with white and yellow painted lines">
+        <figcaption>Layer 2: Line colors, edge markings, and road layout</figcaption>
+      </figure>
     </section>
 
-    <section aria-labelledby="clues-heading">
-      <h2 id="clues-heading">Common Infrastructure Clues</h2>
+    <section aria-labelledby="infra-cards-heading">
+      <h2 id="infra-cards-heading">Four Core Road &amp; Pole Clues</h2>
+      <div class="grid infra-grid">
+        <article class="card">
+          <h3>Center &amp; Edge Lines</h3>
+          <p>
+            Yellow lines in the center are common in the Americas and parts of Asia, while
+            white center lines are widely used across much of Europe. Edge lines and shoulder
+            widths also vary by country.
+          </p>
+          <span class="clue-pill">Clue: Line color + shoulder style</span>
+          <p class="trap-note">Watch out: Temporary work zones can change line colors.</p>
+        </article>
+
+        <article class="card">
+          <h3>Left vs. Right Traffic</h3>
+          <p>
+            Check which side of the road cars drive on, how signs face drivers, and which
+            way junctions and ramps curve. Left-hand traffic stands out in places like the
+            UK, Japan, Australia, and parts of Southern Africa.
+          </p>
+          <span class="clue-pill">Clue: Traffic side + sign angle</span>
+          <p class="trap-note">Watch out: Parked cars or empty roads need a careful check.</p>
+        </article>
+
+        <article class="card">
+          <h3>Utility Poles &amp; Wires</h3>
+          <p>
+            Poles can be made of wood, concrete, or metal, and they often show holes,
+            crossarms, brackets, or numbers. Local power grids and weather conditions shape
+            how poles are built.
+          </p>
+          <span class="clue-pill">Clue: Pole material + crossarms</span>
+          <p class="trap-note">Watch out: Pole styles can shift between rural and city roads.</p>
+        </article>
+
+        <article class="card">
+          <h3>Guardrails &amp; Markers</h3>
+          <p>
+            Metal guardrails, end-piece shapes, reflective bollards, and chevron signs on
+            curves give clear hints about national road standards and maintenance.
+          </p>
+          <span class="clue-pill">Clue: Guardrail ends + bollards</span>
+          <p class="trap-note">Watch out: Older roads may keep older guardrail designs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="clue-comparison" aria-labelledby="clues-heading">
+      <h2 id="clues-heading">Infrastructure Comparison Table</h2>
       <div class="table-wrap">
         <table class="clue-table">
           <thead>
             <tr>
-              <th scope="col">Clue</th>
-              <th scope="col">What to Look For</th>
-              <th scope="col">Where You Often See It</th>
+              <th scope="col">Feature</th>
+              <th scope="col">Pattern A</th>
+              <th scope="col">Pattern B</th>
+              <th scope="col">How It Helps in GeoGuessr</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <th scope="row">Centerlines</th>
-              <td>Yellow lines vs. white lines down the middle of the road</td>
-              <td>Yellow is common in the Americas; white is common across much of Europe</td>
+              <th scope="row">Centerline Color</th>
+              <td>Yellow center lines</td>
+              <td>White center lines</td>
+              <td>Helps separate regions such as much of the Americas from much of Europe</td>
             </tr>
             <tr>
               <th scope="row">Driving Side</th>
-              <td>Which side of the road cars drive on and face</td>
-              <td>Left-hand traffic in the UK, Japan, Australia, and parts of Southern Africa</td>
+              <td>Left-hand traffic</td>
+              <td>Right-hand traffic</td>
+              <td>Quickly narrows down countries like UK, Japan, Australia, or South Africa</td>
             </tr>
             <tr>
               <th scope="row">Utility Poles</th>
-              <td>Wood, concrete, or metal poles, plus crossarms or holes</td>
-              <td>Reflects local power grids and building traditions in each country</td>
+              <td>Concrete or treated wood with arms</td>
+              <td>Metal or distinct holes/patterns</td>
+              <td>Points to local grid standards, wind/ice load, and regional habits</td>
             </tr>
             <tr>
-              <th scope="row">Roadside Posts &amp; Signs</th>
-              <td>Reflective bollards, chevrons, guardrails, and sign shapes</td>
-              <td>Helps separate road types, sharp turns, and regional standards</td>
+              <th scope="row">Bollards &amp; Chevrons</th>
+              <td>Reflective posts or arrow boards</td>
+              <td>Painted stones or simple posts</td>
+              <td>Shows road class, curve warning style, and regional design</td>
+            </tr>
+            <tr>
+              <th scope="row">Road Surface</th>
+              <td>Smooth dark asphalt</td>
+              <td>Rough chipseal, gravel, or concrete</td>
+              <td>Reflects climate freeze-thaw cycles, budget, and rural road types</td>
             </tr>
           </tbody>
         </table>
