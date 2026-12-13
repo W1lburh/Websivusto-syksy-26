@@ -238,3 +238,96 @@ h2 {
 .clue-table tbody th {
   color: var(--accent-dark);
 }
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 3px solid var(--forest);
+  outline-offset: 2px;
+}
+
+.hero-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: center;
+  animation: fadeUp 0.5s ease both;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.hero-actions .btn {
+  margin-top: 0;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+}
+
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+.hero-media {
+  margin: 0;
+  background: rgba(255, 255, 255, 0.14);
+  padding: 0.65rem;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.hero-media img {
+  border-radius: 8px;
+  transition: transform 0.35s ease;
+}
+
+.hero-media:hover img {
+  transform: scale(1.03);
+}
+
+.hero-media figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #e0f2fe;
+}
+
+.trap-note {
+  margin: 0.65rem 0 0;
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--line);
+  font-size: 0.9rem;
+  color: var(--accent-dark);
+  font-weight: 600;
+}
+
+@media (min-width: 700px) {
+  .steps-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .hero-split {
+    grid-template-columns: 1.25fr 0.95fr;
+  }
+}
