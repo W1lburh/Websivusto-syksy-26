@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scripts &amp; Quiz — GeoSignal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="index.html" class="brand">GeoSignal</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="biomes.html">Biomes</a></li>
+          <li><a href="infrastructure.html">Infrastructure</a></li>
+          <li><a href="scripts-and-quiz.html" aria-current="page">Scripts &amp; Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="tag">Language &amp; Self-Check</p>
+      <h1>Scripts, Place Names, and Practice Check</h1>
+      <p>
+        Writing systems and letter shapes narrow down regions fast. Use the short
+        self-check below to practice combining landscape, road, and text clues.
+      </p>
+      <a href="#practice-quiz" class="btn">Jump to Practice Check</a>
+    </section>
+
+    <section aria-labelledby="scripts-heading">
+      <h2 id="scripts-heading">Quick Script &amp; Language Clues</h2>
+      <div class="grid script-grid">
+        <article class="card">
+          <h3>Cyrillic Script</h3>
+          <p>
+            Used across parts of Eastern Europe and Central Asia. Look for letters such as
+            Д, Ж, И, or Щ, and notice small differences between languages like Russian,
+            Bulgarian, or Serbian.
+          </p>
+          <span class="clue-pill">Clue: Д / Ж / И + word endings</span>
+          <p class="trap-note">Watch out: Some countries use both Cyrillic and Latin in signs.</p>
+        </article>
+
+        <article class="card">
+          <h3>Latin &amp; Special Diacritics</h3>
+          <p>
+            Many countries use the Latin alphabet, but special marks narrow it down:
+            ą, ę, ł (Poland), å, ä, ö (Sweden/Finland), or ñ (Spanish-speaking regions).
+          </p>
+          <span class="clue-pill">Clue: Special letters + accents</span>
+          <p class="trap-note">Watch out: Loanwords or brand names can keep foreign spelling.</p>
+        </article>
+
+        <article class="card">
+          <h3>Non-Latin &amp; Regional Scripts</h3>
+          <p>
+            Greek (Α, Ω, Δ), Arabic, Hangul (Korean), Kana/Kanji (Japanese), or Thai
+            often point to a specific country or narrow group of countries right away.
+          </p>
+          <span class="clue-pill">Clue: Distinct script shape</span>
+          <p class="trap-note">Watch out: Tourist areas may add English translations below.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="practice-quiz" aria-labelledby="quiz-heading">
+      <h2 id="quiz-heading">Quick Clue Self-Check</h2>
+      <form class="quiz-form" action="#" method="get">
+        <fieldset class="quiz-group">
+          <legend>1. You see yellow center lines and a flat dry horizon with sparse bushes. Where do you check first?</legend>
+          <label class="option-row">
+            <input type="radio" name="q1" value="americas-dry">
+            <span>Dry interior parts of the Americas or Australia</span>
+          </label>
+          <label class="option-row">
+            <input type="radio" name="q1" value="northern-taiga">
+            <span>Dense boreal pine forest in northern Europe</span>
+          </label>
+          <label class="option-row">
+            <input type="radio" name="q1" value="tropical-rainforest">
+            <span>Evergreen tropical rainforest canopy</span>
+          </label>
+        </fieldset>
+
+        <fieldset class="quiz-group">
+          <legend>2. Which clue helps most when two regions have similar plants?</legend>
+          <label class="option-row">
+            <input type="radio" name="q2" value="text-and-roads">
+            <span>Sign language, script letters, and road markings</span>
+          </label>
+          <label class="option-row">
+            <input type="radio" name="q2" value="random-click">
+            <span>Clicking the middle of the nearest ocean</span>
+          </label>
+        </fieldset>
+
+        <div class="form-row">
+          <label for="favorite-clue">3. Your favorite clue type to look for first:</label>
+          <select id="favorite-clue" name="favorite-clue">
+            <option value="biomes">Biomes, soil, and terrain</option>
+            <option value="infrastructure">Roads, lines, and poles</option>
+            <option value="scripts">Scripts and signs</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="notes">Short note for your own study log (optional):</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Write what you want to practice next..."></textarea>
+        </div>
+
+        <button type="submit" class="btn">Save Selection (Demo)</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>GeoSignal — Student Project (HTML &amp; CSS)</p>
+    </div>
+  </footer>
+</body>
+</html>

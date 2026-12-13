@@ -383,3 +383,66 @@ img {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+.quiz-form {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--forest);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 3rem;
+  box-shadow: 0 8px 18px rgba(15, 36, 44, 0.06);
+}
+
+.quiz-group {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin: 0 0 1.25rem;
+}
+
+.quiz-group legend {
+  font-weight: 700;
+  color: var(--accent-dark);
+  padding-inline: 0.35rem;
+}
+
+.option-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-top: 0.65rem;
+  cursor: pointer;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1.2rem;
+}
+
+.form-row label {
+  font-weight: 700;
+}
+
+.form-row select,
+.form-row textarea {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--ink);
+}
+
+.quiz-form button {
+  border: none;
+  cursor: pointer;
+}
+
+@media (min-width: 700px) {
+  .script-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
